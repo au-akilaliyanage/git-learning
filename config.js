@@ -1,0 +1,1 @@
+consold.log('config.js');
